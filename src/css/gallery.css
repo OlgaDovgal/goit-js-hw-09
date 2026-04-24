@@ -1,0 +1,52 @@
+@import 'simplelightbox/dist/simple-lightbox.min.css';
+* {
+  box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+.gallery-image {
+  max-width: 360px;
+  height: 200px;
+}
+.sl-prev,
+.sl-next,
+.sl-counter,
+.sl-close {
+  color: #fff !important;
+}
+.sl-wrapper {
+  background-color: rgba(46, 47, 66, 0.8);
+}
